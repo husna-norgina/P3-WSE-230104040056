@@ -50,7 +50,8 @@ Praktikum ini membahas **arsitektur Web Service** yang meliputi **Client–Serve
 ### 🔵 1. Diagram Arsitektur Client–Server
 
 **Hasil:**
-![alt text](<1. Diagram Client Server (CS).jpg>)
+
+![Diagram Client Server](evidence/1.%20Diagram%20Client%20Server%20(CS).jpg)
 
 Menampilkan alur komunikasi langsung antara client dan server dengan pola request–response.
 
@@ -63,7 +64,10 @@ Menampilkan alur komunikasi langsung antara client dan server dengan pola reques
 | POST   | `/mahasiswa` | Menambahkan data mahasiswa |
 
 **Hasil:**
-![alt text](<2. POST CS Mahasiswa.png>)
+
+![POST CS Mahasiswa](evidence/2.%20POST%20CS%20Mahasiswa.png)
+
+Menambahkan data mahasiswa baru ke server.
 Server merespons status `201 Created`.
 
 ---
@@ -75,7 +79,10 @@ Server merespons status `201 Created`.
 | GET    | `/mahasiswa` | Menampilkan data mahasiswa |
 
 **Hasil:**
-![alt text](<3. GET CS Mahasiswa.png>)
+
+![GET CS Mahasiswa](evidence/3.%20GET%20CS%20Mahasiswa.png)
+
+Menampilkan seluruh data mahasiswa dalam format JSON.
 Server merespons status `200 OK`.
 
 ---
@@ -87,7 +94,10 @@ Server merespons status `200 OK`.
 | DELETE | `/mahasiswa/{nim}` | Menghapus data mahasiswa |
 
 **Hasil:**
-![alt text](<4. DEL CS Mahasiswa.png>)
+
+![DELETE CS Mahasiswa](evidence/4.%20DEL%20CS%20Mahasiswa.png)
+
+Menghapus data mahasiswa berdasarkan NIM tertentu.
 Server merespons status `200 OK`.
 
 ---
@@ -99,7 +109,10 @@ Server merespons status `200 OK`.
 | PUT    | `/mahasiswa/{nim}` | Mengubah data mahasiswa |
 
 **Hasil:**
-![alt text](<5. PUT CS Mahasiswa.png>)
+
+![PUT CS Mahasiswa](evidence/5.%20PUT%20CS%20Mahasiswa.png)
+
+Memperbarui data mahasiswa yang sudah tersimpan di server.
 Server merespons status `200 OK`.
 
 ---
@@ -107,7 +120,8 @@ Server merespons status `200 OK`.
 ### 🟢 6. Diagram Arsitektur SOA
 
 **Hasil:**
-![alt text](<6. Diagram Service Oriented Architecture (SOA).jpg>)
+
+![Diagram SOA](evidence/6.%20Diagram%20Service%20Oriented%20Architecture%20(SOA).jpg)
 
 Menunjukkan pemisahan layanan Authentication dan Data Service.
 
@@ -120,7 +134,10 @@ Menunjukkan pemisahan layanan Authentication dan Data Service.
 | POST   | `/login` | Login & mendapatkan token JWT |
 
 **Hasil:**
-![alt text](<7. POST SOA Login.png>)
+
+![POST SOA Login](evidence/7.%20POST%20SOA%20Login.png)
+
+Melakukan proses login untuk mendapatkan token JWT.
 Server merespons status `200 OK`.
 
 ---
@@ -132,7 +149,10 @@ Server merespons status `200 OK`.
 | GET    | `/data`  | Akses tanpa Authorization |
 
 **Hasil:**
-![alt text](<8. GET SOA Data No-Auth.png>)
+
+![GET SOA Data No Auth](evidence/8.%20GET%20SOA%20Data%20No-Auth.png)
+
+Percobaan akses data tanpa menyertakan token.
 Server merespons status `401 Unauthorized`.
 
 ---
@@ -144,7 +164,10 @@ Server merespons status `401 Unauthorized`.
 | GET    | `/data`  | Akses dengan JWT |
 
 **Hasil:**
-![alt text](<9. GET SOA Data Auth.png>)
+
+![GET SOA Data Auth](evidence/9.%20GET%20SOA%20Data%20Auth.png)
+
+Mengakses data dengan menyertakan token JWT yang valid.
 Server merespons status `200 OK`.
 
 ---
@@ -156,7 +179,10 @@ Server merespons status `200 OK`.
 | POST   | `/data`  | Menambah data dengan token |
 
 **Hasil:**
-![alt text](<10. POST SOA Data.png>)
+
+![POST SOA Data](evidence/10.%20POST%20SOA%20Data.png)
+
+Menambahkan data pada layanan yang dilindungi token.
 Server merespons status `201 Created`.
 
 ---
@@ -164,7 +190,8 @@ Server merespons status `201 Created`.
 ### 🔴 11. Diagram Arsitektur Microservices
 
 **Hasil:**
-![alt text](<11. Diagram Microservice (MS).jpg>)
+
+![Diagram Microservice](evidence/11.%20Diagram%20Microservice%20(MS).jpg)
 
 Menampilkan arsitektur API Gateway dan layanan terpisah.
 
@@ -177,7 +204,10 @@ Menampilkan arsitektur API Gateway dan layanan terpisah.
 | POST   | `/auth/login` | Login melalui Gateway |
 
 **Hasil:**
-![alt text](<12. POST MS1 Login Gateway.png>)
+
+![POST MS Login Gateway](evidence/12.%20POST%20MS1%20Login%20Gateway.png)
+
+Proses login dilakukan melalui API Gateway.
 Server merespons status `200 OK`.
 
 ---
@@ -189,7 +219,10 @@ Server merespons status `200 OK`.
 | GET    | `/auth/verify` | Verifikasi token JWT |
 
 **Hasil:**
-![alt text](<13. GET MS2 Auth Verify.png>)
+
+![GET MS Auth Verify](evidence/13.%20GET%20MS2%20Auth%20Verify.png)
+
+Melakukan verifikasi token JWT pengguna.
 Server merespons status `200 OK`.
 
 ---
@@ -201,7 +234,10 @@ Server merespons status `200 OK`.
 | GET    | `/api/products` | Akses tanpa token |
 
 **Hasil:**
-![alt text](<14. GET MS3 Product No-Auth.png>)
+
+![GET MS Product No Auth](evidence/14.%20GET%20MS3%20Product%20No-Auth.png)
+
+Mengakses data produk tanpa autentikasi token.
 Server merespons status `401 Unauthorized`.
 
 ---
@@ -213,7 +249,10 @@ Server merespons status `401 Unauthorized`.
 | GET    | `/products` | Akses dengan token |
 
 **Hasil:**
-![alt text](<15. GET MS4 Product.png>)
+
+![GET MS Product](evidence/15.%20GET%20MS4%20Product.png)
+
+Mengambil data produk menggunakan token yang valid.
 Server merespons status `200 OK`.
 
 ---
@@ -225,7 +264,10 @@ Server merespons status `200 OK`.
 | POST   | `/api/products` | Menambah produk |
 
 **Hasil:**
-![alt text](<16. POST MS5 Product.png>)
+
+![POST MS Product](evidence/16.%20POST%20MS5%20Product.png)
+
+Menambahkan data produk baru ke sistem.
 Server merespons status `201 Created`.
 
 ---
@@ -237,7 +279,10 @@ Server merespons status `201 Created`.
 | POST   | `/api/orders` | Membuat order |
 
 **Hasil:**
-![alt text](<17. POST MS6 Order.png>)
+
+![POST MS Order](evidence/17.%20POST%20MS6%20Order.png)
+
+Membuat data pesanan baru.
 Server merespons status `201 Created`.
 
 ---
@@ -249,7 +294,10 @@ Server merespons status `201 Created`.
 | GET    | `/api/notifications` | Melihat notifikasi |
 
 **Hasil:**
-![alt text](<18. GET MS7 Notify.png>)
+
+![GET MS Notify](evidence/18.%20GET%20MS7%20Notify.png)
+
+Mengambil data notifikasi pengguna.
 Server merespons status `200 OK`.
 
 ---
@@ -260,7 +308,8 @@ Server merespons status `200 OK`.
 
 ---
 
-> Semua hasil uji Postman, diagram arsitektur, dan laporan praktikum 3 disimpan di folder: `./evidence/`
+> Semua screenshot hasil uji endpoint dan laporan praktikum disimpan pada folder:  
+> 📂 `./evidence/`
 
 ---
 
