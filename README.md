@@ -1,4 +1,4 @@
-# 🌐 Praktikum — Web Service Architecture
+# 🌐 Praktikum 3 — Web Service Architecture
 
 Praktikum ini membahas **arsitektur Web Service** yang meliputi **Client–Server**, **Service Oriented Architecture (SOA)**, dan **Microservices**. Praktikum dilakukan dengan membangun layanan menggunakan **Node.js (Express)** serta melakukan pengujian komunikasi antar layanan menggunakan **Postman** dan **Browser**.
 
